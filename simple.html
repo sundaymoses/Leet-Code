@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .calculator {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 300px;
+        }
+        h1 {
+            font-size: 24px;
+            color: #333;
+            margin: 0 0 20px;
+            display: inline-block;
+            animation: slideIn 1s ease-out;
+        }
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        .display {
+            width: 100%;
+            height: 50px;
+            background-color: #e0e0e0;
+            border: none;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-size: 20px;
+            text-align: right;
+            padding: 10px;
+            box-sizing: border-box;
+            pointer-events: none;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+        button {
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        button:hover {
+            background-color: #d0d0d0;
+        }
+        button:active {
+            transform: scale(0.95);
+        }
+        .operator {
+            background-color: #ff9500;
+            color: white;
+        }
+        .operator:hover {
+            background-color: #e08500;
+        }
+        .clear {
+            background-color: #ff3b30;
+            color: white;
+        }
+        .clear:hover {
+            background-color: #d63028;
+        }
+        .equals {
+            background-color: #007aff;
+            color: white;
+        }
+        .equals:hover {
+            background-color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h1 style="animation: slideIn 1s ease-out;">A Simple Calculator</h1>
+        <input type="text" class="display" value="0" readonly>
+        <div class="buttons">
+            <button class="clear">C</button>
+            <button>( )</button>
+            <button class="operator">%</button>
+            <button class="operator">÷</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="operator">×</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="operator">-</button>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class="operator">+</button>
+            <button style="grid-column: span 2;">0</button>
+            <button>.</button>
+            <button class="equals">=</button>
+        </div>
+    </div>
+</body>
+</html>
